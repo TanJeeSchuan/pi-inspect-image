@@ -72,6 +72,8 @@ inspect_image("screenshot.png", "Extract all text visible in this image")
 
 If no vision model is configured when the tool runs, you'll be guided through setup on the spot.
 
+Test Change
+
 ## License
 
 MIT
